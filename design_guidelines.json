@@ -1,0 +1,144 @@
+{
+  "project_name": "VNS Talent Hub",
+  "domain": "Education, IT Training, Certifications",
+  "theme_and_archetype": {
+    "theme": "Light",
+    "archetype": "4 (Swiss & High-Contrast)",
+    "vibe": "Authoritative, Elite, Technical, Structured",
+    "reasoning": "For a professional IT training hub, students need to trust the authority of the platform. Instead of generic ed-tech soft designs, we use a Swiss Brutalist approach to signal high standards, precision, and technical rigor."
+  },
+  "typography": {
+    "anti_default_rule": "Inter, Roboto, Open Sans are FORBIDDEN.",
+    "fonts": {
+      "heading": {
+        "family": "'Cabinet Grotesk', sans-serif",
+        "weight": "800",
+        "description": "Technical, bold, authoritative. Use tracking-tighter."
+      },
+      "body": {
+        "family": "'Satoshi', sans-serif",
+        "weight": "400",
+        "description": "Clean, highly readable geometric sans."
+      },
+      "mono": {
+        "family": "'JetBrains Mono', monospace",
+        "weight": "500",
+        "description": "Used for meta-information like course fees, duration, tags, and small labels to give a 'coding/IT' aesthetic."
+      }
+    },
+    "hierarchy": {
+      "h1": "text-5xl md:text-6xl tracking-tighter uppercase font-black",
+      "h2": "text-3xl md:text-4xl tracking-tight font-extrabold",
+      "h3": "text-xl md:text-2xl font-bold",
+      "body": "text-base md:text-lg leading-relaxed text-zinc-700",
+      "meta": "text-xs md:text-sm tracking-[0.1em] uppercase font-mono text-zinc-500"
+    }
+  },
+  "colors": {
+    "primary": {
+      "brand": "#002FA7",
+      "brand_description": "International Klein Blue. Use selectively for primary CTAs and active states."
+    },
+    "base": {
+      "background": "#FFFFFF",
+      "surface": "#F4F4F5",
+      "surface_hover": "#E4E4E7"
+    },
+    "text": {
+      "primary": "#09090B",
+      "secondary": "#52525B",
+      "inverse": "#FFFFFF"
+    },
+    "accent": {
+      "warning": "#FFB800",
+      "success": "#16A34A"
+    },
+    "contrast_rules": "Strict APCA/WCAG adherence. Text on brand color must be #FFFFFF. Use hover:bg-blue-800 on primary buttons."
+  },
+  "spacing_and_layout": {
+    "generous_spacing": "Sections MUST use py-24 md:py-32. Internal container padding should be p-8 to p-12.",
+    "grid_system": "The Technical Grid (Mode B for courses, Mode A for Hero). Use visible 1px borders (border-collapse style) to separatebento boxes.",
+    "alignment": "Strict left-alignment for all dense data and typography. Center alignment is only permitted for primary section headers to create negative space.",
+    "max_width": "max-w-[1400px] mx-auto px-6"
+  },
+  "surfaces_and_components": {
+    "surface_strategy": "Grid Borders & Neo-Brutalism. Cards should be flat with 1px border-zinc-200. No soft shadows.",
+    "buttons": "Square edges (rounded-none). Primary CTAs use solid brand color with harsh hover states (translate-y-[-2px] with solid shadow). Example: bg-blue-700 text-white hover:shadow-[4px_4px_0_#09090B] border border-transparent hover:border-black transition-all",
+    "cards": "border border-zinc-200 bg-white p-6 hover:bg-zinc-50 transition-colors duration-200. For 'Bento' sections, ensure items stretch (h-full).",
+    "forms": "Inputs should have sharp borders (rounded-none), focus:ring-2 focus:ring-brand focus:border-brand.",
+    "navigation": "Sticky header (z-50) using Solid Background with a hard bottom border (border-b border-zinc-200). Must contain Logo, 5 Links, and 'Book Demo' CTA.",
+    "footer": "Massive typography for 'VNS Talent Hub'. Dark contrast (bg-zinc-950 text-white) to anchor the bottom. Padding py-20.",
+    "libraries_required": [
+      "@phosphor-icons/react (for sharp, technical iconography)",
+      "framer-motion (for micro-interactions and staggered entry)",
+      "lucide-react (fallback for shadcn)",
+      "clsx, tailwind-merge (standard utilities)"
+    ]
+  },
+  "imagery_and_media": {
+    "image_urls": [
+      {
+        "id": "hero_bg_architecture",
+        "url": "https://static.prod-images.emergentagent.com/jobs/d5425c02-fe90-4984-bde4-79e58f6e728a/images/5b790bb4d704c074bc9319f713d35d49550be1ffde4cc040c0dbc1639bac8637.png",
+        "description": "Minimalist Swiss brutalist architecture with Klein blue accents.",
+        "usage": "Hero section background image (use with light bg-white/40 overlay or as split-screen graphic)."
+      },
+      {
+        "id": "tech_abstract_courses",
+        "url": "https://static.prod-images.emergentagent.com/jobs/d5425c02-fe90-4984-bde4-79e58f6e728a/images/c8f89cbdbf1378d70a4001c533a781c8e5c67cbbb7a30dd33f7babad62d06ef5.png",
+        "description": "Abstract 3D data visualization and networking nodes.",
+        "usage": "Trainings index page header or Certifications block background."
+      },
+      {
+        "id": "students_coding",
+        "url": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwyfHxzdHVkZW50cyUyMGNvZGluZyUyMG1vZGVybiUyMG9mZmljZXxlbnwwfHx8fDE3NzU1Njg2Nzd8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Students collaborating and coding in a modern setup.",
+        "usage": "Immigrations or About block to show practical learning environment."
+      },
+      {
+        "id": "professional_interview",
+        "url": "https://images.unsplash.com/photo-1758518730162-09a142505bfd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBidXNpbmVzcyUyMGludGVydmlld3xlbnwwfHx8fDE3NzU1Njg2Nzh8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Professional interview setup.",
+        "usage": "Placement Assistance and Mock Interviews sections."
+      }
+    ],
+    "rules": "Never use placeholder images. Render images in high contrast. Avoid heavy blanket overlays; if text contrast is needed, use a gradient mask."
+  },
+  "pages_and_features": {
+    "Home": {
+      "structure": [
+        "Hero: H1 'Transform Your Career with Professional Training', Subtext: Master in-demand software skills, certifications, and placement support. CTA: Book Demo.",
+        "Courses Showcase: Bento Grid displaying 9 categories. Display as modular cards with Mono font tags.",
+        "Certifications Block: Scrolling Marquee (react-fast-marquee) of certification names (AWS, SAP, Azure, CISA).",
+        "Placement Assistance Block: Split section (Image + Checklist of Resume, Mock Interviews, LinkedIn).",
+        "Immigrations Block: Minimal callout card."
+      ]
+    },
+    "Trainings": {
+      "courses_list": [
+        "Data Analytics", "Cyber Security", "Power BI", "Linux Administration", "SAP FICO", "AWS DevOps", "Automation Testing", "Digital Marketing", "Cloud & AI"
+      ],
+      "detail_page_requirements": "Each page MUST contain: Duration (Mono font), Fees (₹20,000-₹65,000 range), Downloadable PDF Button (primary), Demo Class CTA, Trainer Profile (avatar + bio), and a 30-step syllabus using Shadcn Accordion (dense data layout)."
+    },
+    "Certifications": {
+      "content": "List of IT certifications (CISA, CISM, AWS, Azure, SAP). Use grid layout with technical icon sets."
+    },
+    "Services": {
+      "Immigrations": "Student immigrations support details.",
+      "Placement Assistance": "Details on Resume editing, mock interviews, LinkedIn optimization, references.",
+      "Interview Preparation": "Interview questions, hiring updates, market trends. Render as a dense 'Dashboard/Control Room' grid."
+    },
+    "Contact": {
+      "features": "Shadcn Form for inquiries + prominent WhatsApp integration button (+918500722789) styled with brand colors (or standard green)."
+    },
+    "Footer": {
+      "content": "Copyright © 2026 VNS Talent Hub. Trading name: VNS Consulting & Services. Social icons."
+    }
+  },
+  "technical_requirements": {
+    "testing": "All interactive elements MUST have data-testid attributes (e.g., data-testid='hero-cta-button').",
+    "accessibility": "Aria labels on all icons. Ensure color contrast ratios exceed WCAG AA using APCA standard.",
+    "routing": "Use standard React Router DOM implementations for internal links.",
+    "components": "Use pure HTML/Tailwind for marketing layout structures. Use customized Shadcn for interactives (Accordion, Dialog, Form)."
+  }
+}
