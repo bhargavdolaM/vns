@@ -1,53 +1,35 @@
-import { useEffect } from "react";
-import "@/App.css";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import axios from "axios";
-
-const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
-const API = `${BACKEND_URL}/api`;
-
-const Home = () => {
-  const helloWorldApi = async () => {
-    try {
-      const response = await axios.get(`${API}/`);
-      console.log(response.data.message);
-    } catch (e) {
-      console.error(e, `errored out requesting / api`);
-    }
-  };
-
-  useEffect(() => {
-    helloWorldApi();
-  }, []);
-
-  return (
-    <div>
-      <header className="App-header">
-        <a
-          className="App-link"
-          href="https://emergent.sh"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img src="https://avatars.githubusercontent.com/in/1201222?s=120&u=2686cf91179bbafbc7a71bfbc43004cf9ae1acea&v=4" />
-        </a>
-        <p className="mt-5">Building something incredible ~!</p>
-      </header>
-    </div>
-  );
-};
+import React from 'react';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import './App.css';
+import Navigation from './components/Navigation';
+import Footer from './components/Footer';
+import HomePage from './pages/HomePage';
+import TrainingsPage from './pages/TrainingsPage';
+import CourseDetailPage from './pages/CourseDetailPage';
+import CertificationsPage from './pages/CertificationsPage';
+import ImmigrationPage from './pages/ImmigrationPage';
+import PlacementPage from './pages/PlacementPage';
+import InterviewPrepPage from './pages/InterviewPrepPage';
+import ContactPage from './pages/ContactPage';
 
 function App() {
   return (
-    <div className="App">
-      <BrowserRouter>
+    <BrowserRouter>
+      <div className="App">
+        <Navigation />
         <Routes>
-          <Route path="/" element={<Home />}>
-            <Route index element={<Home />} />
-          </Route>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/trainings" element={<TrainingsPage />} />
+          <Route path="/trainings/:courseSlug" element={<CourseDetailPage />} />
+          <Route path="/certifications" element={<CertificationsPage />} />
+          <Route path="/immigrations" element={<ImmigrationPage />} />
+          <Route path="/placement" element={<PlacementPage />} />
+          <Route path="/interview-prep" element={<InterviewPrepPage />} />
+          <Route path="/contact" element={<ContactPage />} />
         </Routes>
-      </BrowserRouter>
-    </div>
+        <Footer />
+      </div>
+    </BrowserRouter>
   );
 }
 

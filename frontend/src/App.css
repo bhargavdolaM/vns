@@ -1,34 +1,66 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+.hero-gradient {
+  background: linear-gradient(135deg, #F4F4F5 0%, #FFFFFF 100%);
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+.brutalist-button {
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.App-link {
-    color: #61dafb;
+.brutalist-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 4px 4px 0 #09090B;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+.brutalist-button:active {
+  transform: translateY(0);
+  box-shadow: 2px 2px 0 #09090B;
+}
+
+.course-card {
+  transition: all 0.2s ease;
+}
+
+.course-card:hover {
+  background-color: #FAFAFA;
+  transform: translateY(-2px);
+}
+
+.demand-bar {
+  height: 4px;
+  background: linear-gradient(90deg, #002FA7 0%, #16A34A 100%);
+  transition: width 0.3s ease;
+}
+
+.marquee-container {
+  overflow: hidden;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F4F4F5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #A1A1AA;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #71717A;
 }
