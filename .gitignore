@@ -19,6 +19,18 @@ node_modules/
 # Testing
 /coverage
 
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Ignore editor / deployment metadata not part of app
+.emergent/
+memory/
+test_reports/
+tests/
+frontend/package-lock.json
+
 # Next.js
 /.next/
 /out/
